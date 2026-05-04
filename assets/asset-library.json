@@ -1,0 +1,42 @@
+{
+  "source": "gpt-image-2 generated asset sheet",
+  "file": "generated/cognitive-training-asset-sheet.png",
+  "assets": [
+    {
+      "id": "community-map",
+      "name": "社区地图素材",
+      "tasks": ["2D地图拓扑推理"],
+      "description": "包含家、医院、超市、银行、邮局、公园和道路。"
+    },
+    {
+      "id": "puzzle-shapes",
+      "name": "拼图与零件素材",
+      "tasks": ["碎片化零件拼接"],
+      "description": "包含几何拼片、七巧板和房屋结构零件。"
+    },
+    {
+      "id": "memory-icons",
+      "name": "动态图像回忆素材",
+      "tasks": ["动态图像回忆"],
+      "description": "包含红圆、蓝方、绿星、黄月、紫花、爱心等高对比图标。"
+    },
+    {
+      "id": "drawing-examples",
+      "name": "照例绘图例图",
+      "tasks": ["照例绘图"],
+      "description": "包含圆形、三角形、重叠方形、房子和时钟。"
+    },
+    {
+      "id": "money-shopping",
+      "name": "计算与购物素材",
+      "tasks": ["数量比较", "模拟购物场景"],
+      "description": "包含钱包、硬币和纸币，可用于金额比较和购物计算。"
+    },
+    {
+      "id": "attention-rhythm",
+      "name": "注意力与节奏素材",
+      "tasks": ["动态追踪", "节奏同步任务"],
+      "description": "包含红色圆形、蓝色方形和序列目标。"
+    }
+  ]
+}
